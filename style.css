@@ -1,0 +1,60 @@
+body {
+    font-family: Arial;
+}
+
+header {
+    position: fixed;
+    width: 100%;
+    background: #333;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 20px;
+}
+
+.logo {
+    color: white;
+    font-weight: bold;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+}
+
+nav ul li {
+    position: relative;
+}
+
+nav ul li a {
+    color: white;
+    padding: 10px;
+    text-decoration: none;
+}
+
+.dropdown {
+    display: none;
+    position: absolute;
+    background: #444;
+}
+
+nav ul li:hover .dropdown {
+    display: block;
+}
+
+.content {
+    margin-top: 80px;
+    padding: 20px;
+}
+
+.products {
+    display: flex;
+    gap: 20px;
+}
+
+.card {
+    border: 1px solid #ccc;
+    padding: 10px;
+}
